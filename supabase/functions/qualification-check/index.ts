@@ -1,6 +1,6 @@
 // supabase/functions/qualification-check/index.ts
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2'
-import { Resend } from 'https://esm.sh/resend@2'
+import { createClient } from 'npm:@supabase/supabase-js@2'
+import { Resend } from 'npm:resend@2'
 
 const supabase = createClient(
   Deno.env.get('SUPABASE_URL')!,
