@@ -1,0 +1,6 @@
+# Beide ruft nur der Server der App mit dem Service-Role-Schlüssel auf.
+[functions.camp-status-update]
+verify_jwt = true
+
+[functions.qualification-check]
+verify_jwt = true
